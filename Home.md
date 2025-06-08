@@ -1,4 +1,4 @@
-Welcome to the mbti2trip wiki!
+## Welcome to the mbti2trip wiki!
 
 💻 Architecture: [Project Architecture](https://github.com/hyeri0903/mbti2trip/wiki/Project-Architecture)
 
